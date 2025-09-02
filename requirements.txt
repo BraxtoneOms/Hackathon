@@ -1,0 +1,6 @@
+Flask==2.2.5
+Flask-Cors==3.0.10
+Flask-SQLAlchemy==3.0.3
+PyMySQL==1.0.3
+openai>=1.40.0
+python-dotenv==1.0.0

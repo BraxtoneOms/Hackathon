@@ -1,0 +1,14 @@
+body { font-family: "Montserrat", sans-serif; }
+.navbar-brand { font-size: 1.1rem; }
+#chips .chip {
+  display:inline-flex; align-items:center; gap:8px;
+  background:#e9f5ff; color:#034f84; padding:6px 10px;
+  border-radius:20px; margin-right:6px; margin-bottom:6px; font-weight:600;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+.recipe-card {
+  transition: transform .12s ease, box-shadow .12s ease;
+  border-radius:12px;
+}
+.recipe-card:hover { transform: translateY(-6px); box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+.badge-ingredient { background: #fff3cd; color:#7a4b00; border:1px solid rgba(0,0,0,0.06); }
